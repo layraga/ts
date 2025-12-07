@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACA-GenAI: Simulasi Ujian Interaktif | SPECTACULAR DESIGN</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 id="main-title">ACA-GenAI: Full Featured Exam Simulator</h1>
+            <button id="language-toggle">🇮🇩 ID / 🇺🇸 EN</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <aside id="side-menu">
+            <h3 id="menu-title">Menu Utama</h3>
+            <button class="nav-btn active" id="btn-home">🏠 Beranda</button>
+            <button class="nav-btn" id="btn-history">⏳ Riwayat Tes</button>
+        </aside>
+
+        <main id="main-content">
+            <div id="info-panel" class="panel active-panel">
+                <h2>✨ Selamat Datang, Insinyur GenAI!</h2>
+                <p>Simulasi ini memiliki **50 soal** dengan batas waktu **45 menit**. Desain ini memastikan pengalaman belajar yang nyaman dan profesional.</p>
+                <div class="setting-box">
+                    <strong>⏰ Batas Waktu: <span id="time-limit-display">45 Menit</span></strong>
+                </div>
+                <p class="motivation">Tampilan modern, responsif, dan kaya fitur ini akan mendukung persiapan Anda.</p>
+                <button id="start-quiz-btn" class="modern-btn primary-btn">Mulai Ujian 🚀</button>
+            </div>
+
+            <div id="quiz-area" class="panel" style="display: none;">
+                <div class="quiz-header">
+                    <div id="timer-display" class="timer">⏰ 00:00</div>
+                    <div id="progress-container">
+                        <div id="progress-bar"></div>
+                    </div>
+                </div>
+
+                <div id="question-card" class="question-card">
+                    <h3 id="question-text"></h3>
+                    <div id="options-container" class="options-container"></div>
+                </div>
+
+                <div id="question-navigation" class="q-nav-grid">
+                    </div>
+                
+                <div class="quiz-footer">
+                    <button id="prev-question-btn" class="modern-btn secondary-btn" disabled>← Sebelumnya</button>
+                    <button id="next-question-btn" class="modern-btn secondary-btn">Selanjutnya →</button>
+                    <button id="finish-quiz-btn" class="modern-btn primary-btn finish-btn">Selesai Ujian</button>
+                </div>
+            </div>
+
+            <div id="results-area" class="panel" style="display: none;">
+                <h2>🏆 Hasil Ujian Anda</h2>
+                <p id="score-summary"></p>
+                <p id="pass-message"></p>
+                <button id="view-details-btn" class="modern-btn secondary-btn">Lihat Detail Jawaban</button>
+                <button id="restart-quiz-btn" class="modern-btn primary-btn">Kembali ke Beranda</button>
+            </div>
+            
+            <div id="detail-area" class="panel" style="display: none;">
+                <h2>📋 Detail Jawaban</h2>
+                <div id="detail-list" class="detail-list-container">
+                    </div>
+                <button id="back-to-results-btn" class="modern-btn secondary-btn">← Kembali ke Ringkasan</button>
+            </div>
+
+            <div id="history-panel" class="panel" style="display: none;">
+                <h2>⏳ Riwayat Tes Lokal</h2>
+                <div id="history-list" class="history-list-container">
+                    <p id="no-history-msg">Belum ada riwayat tes tersimpan.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
